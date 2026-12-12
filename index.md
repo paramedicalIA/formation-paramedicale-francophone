@@ -15,7 +15,8 @@ Ces modules sont transversaux et concernent toutes les spécialités :
 
 *(D'autres modules et spécialités arrivent prochainement...)*
 
----
+---- [**Cours : Terminologie médicale**](01-socle-commun/terminologie-medicale/README.md) : Guide bilingue (Français/Arabe) pour comprendre, décomposer et construire les termes médicaux.
+- [📥 **Télécharger le PDF du cours**](01-socle-commun/terminologie-medicale/module.pdf)
 
 ## 🌍 Rejoignez la communauté
 
