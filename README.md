@@ -19,5 +19,5 @@ Bienvenue dans le module de **Terminologie médicale** (Socle commun — 1er sem
 - [07. Corrigé pédagogique](07-corrige.md)
 - [08. Conclusion et Mémo](08-memo.md)
 
----
+---- [📥 **Télécharger la version PDF du module**](module.pdf)
 *Guide bilingue (Français / Arabe) — Édition pédagogique 2026–2027*
