@@ -21,10 +21,12 @@ Notre programme s'appuie sur le référentiel algérien de formation paramédica
 ## 🌍 Rejoignez la communauté
 
 Retrouvez-nous sur nos réseaux pour ne rien manquer :
+
 - **Facebook** : [ParamedicalIA](https://www.facebook.com/ParamedicalIA)
-- **TikTok** : *[Lien à venir]*
-- **YouTube** : *[Lien à venir]*
-- **WhatsApp** : *[Lien à venir]*
+- **YouTube** : [@IAPARAMEDICAL](https://www.youtube.com/@IAPARAMEDICAL)
+- **TikTok** : [@paramedical.ia](https://www.tiktok.com/@paramedical.ia)
+- **Instagram** : [@paramedical_ia](https://www.instagram.com/paramedical_ia)
+- **WhatsApp** : [Rejoindre la chaîne](https://whatsapp.com/channel/0029Vb9ih4aJP20xfShOve3s)
 
 ---
 *Édition pédagogique — 2026–2027*
