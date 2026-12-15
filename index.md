@@ -13,7 +13,7 @@ Notre programme s'appuie sur le référentiel algérien de formation paramédica
 
 - [**Cours : Terminologie médicale**](01-socle-commun/terminologie-medicale/README.md) : Guide bilingue (Français/Arabe) pour comprendre, décomposer et construire les termes médicaux.
 - [📥 **Télécharger le PDF du cours**](01-socle-commun/terminologie-medicale/module.pdf)
-- [🧩 **Quiz LEGO MÉDICAL N° 01**](01-socle-commun/terminologie-medicale/09-quiz-lego-01.md) : Exercices d'application et quiz de révision.
+- [🧩 **Quiz LEGO MÉDICAL N° 01**](01-socle-commun/terminologie-medicale/09-quiz-lego-01.html) : Exercices d'application et quiz de révision.
 
 ### 🍼 Spécialités sans bac
 
