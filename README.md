@@ -1,29 +1,22 @@
-# Lexique professionnel de puériculture
+# Terminologie médicale
 
-## Français – العربية – English
+Module du socle commun — premier semestre.
 
-Bienvenue dans le lexique professionnel de puériculture. Ce document pédagogique évolutif est destiné aux apprenants de la spécialité **Auxiliaire de puériculture** (spécialité sans bac).
+## 📚 Sommaire du module
 
----
-
-## 📚 Sommaire
-
-- [00. Rappel — Comment se construit un terme médical ?](00-rappel-terminologie.md)
-- [01. Notions générales de puériculture](01-notions-generales.md)
-- [02. Anatomie et physiologie (1/2)](02-anatomie-physiologie-1.md)
-- [02. Anatomie et physiologie (2/2)](02-anatomie-physiologie-2.md)
-
----
-
-## 🎯 Public concerné
-
-- Auxiliaires de puériculture
-- Élèves aides-soignants (option puériculture)
-- Tout apprenant souhaitant enrichir son vocabulaire professionnel
+- [00. Présentation du guide](00-presentation.md)
+- [01. Découvrir la terminologie médicale](01-decouvrir.md)
+- [02. Les racines médicales (1/2)](02-racines-1.md)
+- [02. Les racines médicales (2/2)](02-racines-2.md)
+- [03. Les préfixes médicaux (1/2)](03-prefixes-1.md)
+- [03. Les préfixes médicaux (2/2)](03-prefixes-2.md)
+- [04. Les suffixes (1/2)](04-suffixes-1.md)
+- [04. Les suffixes (2/2)](04-suffixes-2.md)
+- [05. Construire et décomposer les termes](05-construire.md)
+- [06. Exercices d'application](06-exercices.md)
+- [07. Corrigé pédagogique](07-corrige.md)
+- [08. Conclusion et Mémo](08-memo.md)
 
 ---
-
-> ⚠️ **Note** : Ce document constitue un support terminologique et pédagogique. Il ne remplace pas l'étude détaillée de l'anatomie et de la physiologie ni les protocoles professionnels en vigueur.
-
----
+*Guide bilingue (Français / Arabe) — Édition pédagogique 2026–2027*
 *PARAMÉDICAL IA — Le savoir médical et la pédagogie à l'ère de l'intelligence artificielle*
